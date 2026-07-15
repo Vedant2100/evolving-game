@@ -1,0 +1,241 @@
+{
+  "id": "switch_planning_curriculum",
+  "source_failure_mode": "missing_switch_planning",
+  "target_skill": "switch_planning_skill.md",
+  "worlds": [
+    {
+      "id": "switch_easy",
+      "difficulty": "easy",
+      "description": "Switch is visible and adjacent to wall it opens.",
+      "teaches": [
+        "identify_switch",
+        "activate_switch"
+      ],
+      "level": {
+        "id": "switch_easy",
+        "name": "Simple Switch",
+        "split": "practice",
+        "width": 6,
+        "height": 6,
+        "start": [
+          0,
+          0
+        ],
+        "goal": [
+          5,
+          5
+        ],
+        "walls": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "keys": [],
+        "doors": [],
+        "traps": [],
+        "switches": [
+          {
+            "pos": [
+              2,
+              4
+            ],
+            "target": [
+              3,
+              4
+            ],
+            "effect": "open"
+          }
+        ],
+        "max_steps": 25,
+        "target_skill": "switch_planning"
+      }
+    },
+    {
+      "id": "switch_medium",
+      "difficulty": "medium",
+      "description": "Switch is far from the wall it opens.",
+      "teaches": [
+        "plan_switch_route"
+      ],
+      "level": {
+        "id": "switch_medium",
+        "name": "Remote Switch",
+        "split": "practice",
+        "width": 8,
+        "height": 8,
+        "start": [
+          0,
+          0
+        ],
+        "goal": [
+          7,
+          7
+        ],
+        "walls": [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "keys": [],
+        "doors": [],
+        "traps": [],
+        "switches": [
+          {
+            "pos": [
+              0,
+              7
+            ],
+            "target": [
+              4,
+              6
+            ],
+            "effect": "open"
+          }
+        ],
+        "max_steps": 40,
+        "target_skill": "switch_planning"
+      }
+    },
+    {
+      "id": "switch_hard",
+      "difficulty": "hard",
+      "description": "Two switches required, must activate in correct order.",
+      "teaches": [
+        "multi_switch_planning"
+      ],
+      "level": {
+        "id": "switch_hard",
+        "name": "Two Switches",
+        "split": "practice",
+        "width": 8,
+        "height": 8,
+        "start": [
+          0,
+          0
+        ],
+        "goal": [
+          7,
+          7
+        ],
+        "walls": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "keys": [],
+        "doors": [],
+        "traps": [],
+        "switches": [
+          {
+            "pos": [
+              0,
+              6
+            ],
+            "target": [
+              3,
+              5
+            ],
+            "effect": "open"
+          },
+          {
+            "pos": [
+              5,
+              7
+            ],
+            "target": [
+              6,
+              7
+            ],
+            "effect": "open"
+          }
+        ],
+        "max_steps": 50,
+        "target_skill": "switch_planning"
+      }
+    }
+  ],
+  "source": "mock"
+}

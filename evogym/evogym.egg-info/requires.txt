@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+jinja2
+pydantic
+typer
+rich
+python-dotenv
+
+[dev]
+pytest
+ruff

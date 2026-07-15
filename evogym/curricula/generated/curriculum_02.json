@@ -1,0 +1,38 @@
+{
+  "id": "curriculum_02",
+  "source_failure_mode": "poor_backtracking",
+  "target_skill": "key_door_skill.md",
+  "worlds": [
+    {
+      "id": "backtrack_easy_04",
+      "difficulty": "easy",
+      "description": "A simple grid-world with a few dead ends. The agent must learn to backtrack and explore unvisited areas.",
+      "teaches": [
+        "explore_unvisited_areas",
+        "avoid_loops"
+      ],
+      "level": null
+    },
+    {
+      "id": "backtrack_medium_05",
+      "difficulty": "medium",
+      "description": "A more complex grid-world with multiple dead ends and loops. The agent must learn to backtrack effectively without getting stuck in infinite loops.",
+      "teaches": [
+        "efficient_backtracking",
+        "avoid_infinite_loops"
+      ],
+      "level": null
+    },
+    {
+      "id": "backtrack_hard_06",
+      "difficulty": "hard",
+      "description": "A challenging grid-world with complex dead ends and multiple layers of exploration. The agent must learn to backtrack strategically and efficiently.",
+      "teaches": [
+        "strategic_backtracking",
+        "complex_exploration"
+      ],
+      "level": null
+    }
+  ],
+  "source": "mock"
+}

@@ -1,0 +1,168 @@
+{
+  "id": "trap_avoidance_curriculum",
+  "source_failure_mode": "trap_blindness",
+  "target_skill": "trap_avoidance_skill.md",
+  "worlds": [
+    {
+      "id": "trap_avoidance_easy",
+      "difficulty": "easy",
+      "description": "Single trap on the direct path, easy detour available.",
+      "teaches": [
+        "detect_trap",
+        "plan_safe_path"
+      ],
+      "level": {
+        "id": "trap_avoidance_easy",
+        "name": "Single Trap Detour",
+        "split": "practice",
+        "width": 6,
+        "height": 6,
+        "start": [
+          0,
+          0
+        ],
+        "goal": [
+          5,
+          0
+        ],
+        "walls": [],
+        "keys": [],
+        "doors": [],
+        "traps": [
+          {
+            "pos": [
+              3,
+              0
+            ]
+          }
+        ],
+        "switches": [],
+        "max_steps": 20,
+        "target_skill": "trap_avoidance"
+      }
+    },
+    {
+      "id": "trap_avoidance_medium",
+      "difficulty": "medium",
+      "description": "Multiple traps forming a barrier; must find gap.",
+      "teaches": [
+        "navigate_trap_field"
+      ],
+      "level": {
+        "id": "trap_avoidance_medium",
+        "name": "Trap Barrier",
+        "split": "practice",
+        "width": 8,
+        "height": 8,
+        "start": [
+          0,
+          0
+        ],
+        "goal": [
+          7,
+          0
+        ],
+        "walls": [],
+        "keys": [],
+        "doors": [],
+        "traps": [
+          {
+            "pos": [
+              3,
+              0
+            ]
+          },
+          {
+            "pos": [
+              3,
+              1
+            ]
+          },
+          {
+            "pos": [
+              3,
+              2
+            ]
+          },
+          {
+            "pos": [
+              4,
+              0
+            ]
+          },
+          {
+            "pos": [
+              4,
+              1
+            ]
+          }
+        ],
+        "switches": [],
+        "max_steps": 30,
+        "target_skill": "trap_avoidance"
+      }
+    },
+    {
+      "id": "trap_avoidance_hard",
+      "difficulty": "hard",
+      "description": "Traps surround the goal; only one safe approach.",
+      "teaches": [
+        "precise_trap_navigation"
+      ],
+      "level": {
+        "id": "trap_avoidance_hard",
+        "name": "Trap Ring",
+        "split": "practice",
+        "width": 8,
+        "height": 8,
+        "start": [
+          0,
+          0
+        ],
+        "goal": [
+          6,
+          6
+        ],
+        "walls": [],
+        "keys": [],
+        "doors": [],
+        "traps": [
+          {
+            "pos": [
+              5,
+              6
+            ]
+          },
+          {
+            "pos": [
+              6,
+              5
+            ]
+          },
+          {
+            "pos": [
+              7,
+              6
+            ]
+          },
+          {
+            "pos": [
+              6,
+              7
+            ]
+          },
+          {
+            "pos": [
+              5,
+              5
+            ]
+          }
+        ],
+        "switches": [],
+        "max_steps": 35,
+        "target_skill": "trap_avoidance"
+      }
+    }
+  ],
+  "source": "mock"
+}

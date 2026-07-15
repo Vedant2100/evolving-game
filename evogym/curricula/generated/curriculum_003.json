@@ -1,0 +1,37 @@
+{
+  "id": "curriculum_003",
+  "source_failure_mode": "trap_blindness",
+  "target_skill": "trap_avoidance.md",
+  "worlds": [
+    {
+      "id": "practice_world_easy_003",
+      "difficulty": "easy",
+      "description": "A simple grid-world with a single trap. The agent must learn to avoid stepping on the trap.",
+      "teaches": [
+        "trap_avoidance"
+      ],
+      "level": null
+    },
+    {
+      "id": "practice_world_medium_003",
+      "difficulty": "medium",
+      "description": "A grid-world with multiple traps, some of which are hidden. The agent must navigate while avoiding all traps.",
+      "teaches": [
+        "complex_navigation",
+        "trap_recognition"
+      ],
+      "level": null
+    },
+    {
+      "id": "practice_world_hard_003",
+      "difficulty": "hard",
+      "description": "A complex grid-world with multiple types of traps and decoys. The agent must identify and avoid all traps.",
+      "teaches": [
+        "advanced_trapping",
+        "decoy_recognition"
+      ],
+      "level": null
+    }
+  ],
+  "source": "mock"
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "failure_id": "key_door_train_01",
+    "level_id": "",
+    "failure_mode": "missing_key_door_reasoning",
+    "missing_capability": "The agent needs to learn how to reason about key and door interactions, including recognizing the need for a key to open a door.",
+    "evidence": [
+      "Exceeded step budget",
+      "Agent repeatedly moved down without finding or using the key"
+    ],
+    "recommended_practice_worlds": [
+      "key_door_train_02",
+      "key_door_train_03"
+    ],
+    "source": "ollama"
+  },
+  {
+    "failure_id": "heldout_key_door_01",
+    "level_id": "",
+    "failure_mode": "missing_key_door_reasoning",
+    "missing_capability": "The agent needs to learn how to reason about key and door interactions, including recognizing the need for a key to open a door.",
+    "evidence": [
+      "Exceeded step budget",
+      "Agent repeatedly moved down without finding or using the key"
+    ],
+    "recommended_practice_worlds": [
+      "key_door_train_02",
+      "key_door_train_03"
+    ],
+    "source": "ollama"
+  },
+  {
+    "failure_id": "adv_decoy_key_01",
+    "level_id": "",
+    "failure_mode": "trap_blindness",
+    "missing_capability": "The agent needs to learn how to detect and avoid traps, recognizing that stepping on a trap results in failure.",
+    "evidence": [
+      "Stepped on trap"
+    ],
+    "recommended_practice_worlds": [
+      "trap_avoidance_01",
+      "trap_avoidance_02"
+    ],
+    "source": "ollama"
+  }
+]

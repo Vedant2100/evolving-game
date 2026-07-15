@@ -1,0 +1,38 @@
+{
+  "id": "curriculum_backtrack_practice_01",
+  "source_failure_mode": "poor_backtracking",
+  "target_skill": "backtrack_skill.md",
+  "worlds": [
+    {
+      "id": "easy_world_backtrack_01",
+      "difficulty": "easy",
+      "description": "Simple environment with a single path and minimal backtracking required.",
+      "teaches": [
+        "basic_pathfinding",
+        "simple_backtracking"
+      ],
+      "level": null
+    },
+    {
+      "id": "medium_world_backtrack_01",
+      "difficulty": "medium",
+      "description": "Multiple paths, requiring the agent to backtrack and choose the correct one.",
+      "teaches": [
+        "path_choice",
+        "backtracking_strategies"
+      ],
+      "level": null
+    },
+    {
+      "id": "hard_world_backtrack_01",
+      "difficulty": "hard",
+      "description": "Complex environment with multiple dead ends and backtracking required for success.",
+      "teaches": [
+        "advanced_backtracking",
+        "efficient_pathfinding"
+      ],
+      "level": null
+    }
+  ],
+  "source": "mock"
+}

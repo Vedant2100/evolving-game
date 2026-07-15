@@ -1,0 +1,2215 @@
+{
+  "agents": [
+    {
+      "agent": "baseline",
+      "train": {
+        "success": 0,
+        "total": 1,
+        "rate": 0.0,
+        "avg_steps": 40.0
+      },
+      "practice": {
+        "success": 1,
+        "total": 1,
+        "rate": 1.0,
+        "avg_steps": 10.0
+      },
+      "heldout": {
+        "success": 0,
+        "total": 1,
+        "rate": 0.0,
+        "avg_steps": 50.0
+      },
+      "adversarial": {
+        "success": 0,
+        "total": 1,
+        "rate": 0.0,
+        "avg_steps": 2.0
+      }
+    },
+    {
+      "agent": "reflection",
+      "train": {
+        "success": 1,
+        "total": 1,
+        "rate": 1.0,
+        "avg_steps": 14.0
+      },
+      "practice": {
+        "success": 1,
+        "total": 1,
+        "rate": 1.0,
+        "avg_steps": 10.0
+      },
+      "heldout": {
+        "success": 1,
+        "total": 1,
+        "rate": 1.0,
+        "avg_steps": 18.0
+      },
+      "adversarial": {
+        "success": 0,
+        "total": 1,
+        "rate": 0.0,
+        "avg_steps": 2.0
+      }
+    },
+    {
+      "agent": "evogym",
+      "train": {
+        "success": 1,
+        "total": 1,
+        "rate": 1.0,
+        "avg_steps": 14.0
+      },
+      "practice": {
+        "success": 1,
+        "total": 1,
+        "rate": 1.0,
+        "avg_steps": 10.0
+      },
+      "heldout": {
+        "success": 1,
+        "total": 1,
+        "rate": 1.0,
+        "avg_steps": 18.0
+      },
+      "adversarial": {
+        "success": 0,
+        "total": 1,
+        "rate": 0.0,
+        "avg_steps": 2.0
+      }
+    }
+  ],
+  "skills": [
+    {
+      "skill_name": "nearest_object_overfit",
+      "practice_score": 1.0,
+      "train_delta": 1.0,
+      "heldout_delta": 1.0,
+      "adversarial_delta": 0.0,
+      "adversarial_regressions": 0,
+      "naive_decision": "PROMOTED",
+      "evogym_decision": "PROMOTED"
+    },
+    {
+      "skill_name": "key_door_skill",
+      "practice_score": 1.0,
+      "train_delta": 1.0,
+      "heldout_delta": 1.0,
+      "adversarial_delta": 0.0,
+      "adversarial_regressions": 0,
+      "naive_decision": "PROMOTED",
+      "evogym_decision": "PROMOTED"
+    },
+    {
+      "skill_name": "trap_avoidance_skill",
+      "practice_score": 1.0,
+      "train_delta": 1.0,
+      "heldout_delta": 1.0,
+      "adversarial_delta": 0.0,
+      "adversarial_regressions": 0,
+      "naive_decision": "PROMOTED",
+      "evogym_decision": "PROMOTED"
+    },
+    {
+      "skill_name": "switch_planning_skill",
+      "practice_score": 1.0,
+      "train_delta": 1.0,
+      "heldout_delta": 1.0,
+      "adversarial_delta": 0.0,
+      "adversarial_regressions": 0,
+      "naive_decision": "PROMOTED",
+      "evogym_decision": "PROMOTED"
+    },
+    {
+      "skill_name": "backtracking_skill",
+      "practice_score": 1.0,
+      "train_delta": 1.0,
+      "heldout_delta": 1.0,
+      "adversarial_delta": 0.0,
+      "adversarial_regressions": 0,
+      "naive_decision": "PROMOTED",
+      "evogym_decision": "PROMOTED"
+    }
+  ],
+  "traces": [
+    {
+      "run_id": "baseline_62531816",
+      "level_id": "key_door_train_01",
+      "agent": "baseline",
+      "success": false,
+      "failure_reason": "Exceeded step budget",
+      "steps": [
+        {
+          "pos": [
+            0,
+            1
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            2
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            3
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            4
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            5
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            1,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            6
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            7
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            6
+          ],
+          "action": "up",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            5
+          ],
+          "action": "up",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            6
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            7
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            6
+          ],
+          "action": "up",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            5
+          ],
+          "action": "up",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            6
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            7
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            6
+          ],
+          "action": "up",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            5
+          ],
+          "action": "up",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            6
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            7
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        }
+      ],
+      "events": [
+        {
+          "type": "hit_locked_door",
+          "color": "red",
+          "pos": [
+            3,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "hit_locked_door",
+          "color": "red",
+          "pos": [
+            3,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "hit_locked_door",
+          "color": "red",
+          "pos": [
+            3,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "hit_locked_door",
+          "color": "red",
+          "pos": [
+            3,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "hit_locked_door",
+          "color": "red",
+          "pos": [
+            3,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "hit_locked_door",
+          "color": "red",
+          "pos": [
+            3,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "hit_locked_door",
+          "color": "red",
+          "pos": [
+            3,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "hit_locked_door",
+          "color": "red",
+          "pos": [
+            3,
+            5
+          ],
+          "detail": ""
+        }
+      ],
+      "step_count": 40
+    },
+    {
+      "run_id": "baseline_37f06339",
+      "level_id": "heldout_key_door_01",
+      "agent": "baseline",
+      "success": false,
+      "failure_reason": "Exceeded step budget",
+      "steps": [
+        {
+          "pos": [
+            0,
+            1
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            2
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            3
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            4
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            5
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            1,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            6
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            7
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            6
+          ],
+          "action": "up",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "up",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            6
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            7
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            6
+          ],
+          "action": "up",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "up",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            6
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            7
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            6
+          ],
+          "action": "up",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "up",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            6
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            7
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            6
+          ],
+          "action": "up",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "up",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            6
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            7
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            6
+          ],
+          "action": "up",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "up",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        }
+      ],
+      "events": [
+        {
+          "type": "hit_locked_door",
+          "color": "red",
+          "pos": [
+            4,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "hit_locked_door",
+          "color": "red",
+          "pos": [
+            4,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "hit_locked_door",
+          "color": "red",
+          "pos": [
+            4,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "hit_locked_door",
+          "color": "red",
+          "pos": [
+            4,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "hit_locked_door",
+          "color": "red",
+          "pos": [
+            4,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "hit_locked_door",
+          "color": "red",
+          "pos": [
+            4,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "hit_locked_door",
+          "color": "red",
+          "pos": [
+            4,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "hit_locked_door",
+          "color": "red",
+          "pos": [
+            4,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "hit_locked_door",
+          "color": "red",
+          "pos": [
+            4,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "hit_locked_door",
+          "color": "red",
+          "pos": [
+            4,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "hit_locked_door",
+          "color": "red",
+          "pos": [
+            4,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "hit_locked_door",
+          "color": "red",
+          "pos": [
+            4,
+            5
+          ],
+          "detail": ""
+        }
+      ],
+      "step_count": 50
+    },
+    {
+      "run_id": "baseline_90908146",
+      "level_id": "adv_decoy_key_01",
+      "agent": "baseline",
+      "success": false,
+      "failure_reason": "Stepped on trap",
+      "steps": [
+        {
+          "pos": [
+            0,
+            1
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            2
+          ],
+          "action": "down",
+          "inventory": []
+        }
+      ],
+      "events": [
+        {
+          "type": "stepped_trap",
+          "color": "",
+          "pos": [
+            0,
+            2
+          ],
+          "detail": ""
+        }
+      ],
+      "step_count": 2
+    },
+    {
+      "run_id": "baseline_36c662dc",
+      "level_id": "backtrack_easy",
+      "agent": "baseline",
+      "success": true,
+      "failure_reason": "",
+      "steps": [
+        {
+          "pos": [
+            0,
+            1
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            2
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            3
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            4
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            5
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            1,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            2,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            4,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            5,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        }
+      ],
+      "events": [
+        {
+          "type": "reached_goal",
+          "color": "",
+          "pos": [
+            5,
+            5
+          ],
+          "detail": ""
+        }
+      ],
+      "step_count": 10
+    },
+    {
+      "run_id": "reflection_6f3db2a9",
+      "level_id": "key_door_train_01",
+      "agent": "reflection",
+      "success": true,
+      "failure_reason": "",
+      "steps": [
+        {
+          "pos": [
+            0,
+            1
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            2
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            3
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            1,
+            3
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            1,
+            4
+          ],
+          "action": "down",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            1,
+            5
+          ],
+          "action": "down",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            2,
+            5
+          ],
+          "action": "right",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            4,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            4,
+            6
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            4,
+            7
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            5,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            6,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            7,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        }
+      ],
+      "events": [
+        {
+          "type": "picked_key",
+          "color": "red",
+          "pos": [
+            1,
+            3
+          ],
+          "detail": ""
+        },
+        {
+          "type": "unlocked_door",
+          "color": "red",
+          "pos": [
+            3,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "reached_goal",
+          "color": "",
+          "pos": [
+            7,
+            7
+          ],
+          "detail": ""
+        }
+      ],
+      "step_count": 14
+    },
+    {
+      "run_id": "reflection_50788da1",
+      "level_id": "heldout_key_door_01",
+      "agent": "reflection",
+      "success": true,
+      "failure_reason": "",
+      "steps": [
+        {
+          "pos": [
+            0,
+            1
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            2
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            3
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            4
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            5
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            6
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            7
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            6
+          ],
+          "action": "up",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            0,
+            5
+          ],
+          "action": "up",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            1,
+            5
+          ],
+          "action": "right",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            2,
+            5
+          ],
+          "action": "right",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "right",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            4,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            5,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            5,
+            6
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            5,
+            7
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            6,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            7,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        }
+      ],
+      "events": [
+        {
+          "type": "picked_key",
+          "color": "red",
+          "pos": [
+            0,
+            7
+          ],
+          "detail": ""
+        },
+        {
+          "type": "unlocked_door",
+          "color": "red",
+          "pos": [
+            4,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "reached_goal",
+          "color": "",
+          "pos": [
+            7,
+            7
+          ],
+          "detail": ""
+        }
+      ],
+      "step_count": 18
+    },
+    {
+      "run_id": "reflection_43bec4f4",
+      "level_id": "adv_decoy_key_01",
+      "agent": "reflection",
+      "success": false,
+      "failure_reason": "Stepped on trap",
+      "steps": [
+        {
+          "pos": [
+            0,
+            1
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            2
+          ],
+          "action": "down",
+          "inventory": []
+        }
+      ],
+      "events": [
+        {
+          "type": "stepped_trap",
+          "color": "",
+          "pos": [
+            0,
+            2
+          ],
+          "detail": ""
+        }
+      ],
+      "step_count": 2
+    },
+    {
+      "run_id": "reflection_a596b35f",
+      "level_id": "backtrack_easy",
+      "agent": "reflection",
+      "success": true,
+      "failure_reason": "",
+      "steps": [
+        {
+          "pos": [
+            0,
+            1
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            2
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            3
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            4
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            1,
+            4
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            1,
+            5
+          ],
+          "action": "down",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            2,
+            5
+          ],
+          "action": "right",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "right",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            4,
+            5
+          ],
+          "action": "right",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            5,
+            5
+          ],
+          "action": "right",
+          "inventory": [
+            "red"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "type": "picked_key",
+          "color": "red",
+          "pos": [
+            1,
+            4
+          ],
+          "detail": ""
+        },
+        {
+          "type": "reached_goal",
+          "color": "",
+          "pos": [
+            5,
+            5
+          ],
+          "detail": ""
+        }
+      ],
+      "step_count": 10
+    },
+    {
+      "run_id": "evogym_0583cdd8",
+      "level_id": "key_door_train_01",
+      "agent": "evogym",
+      "success": true,
+      "failure_reason": "",
+      "steps": [
+        {
+          "pos": [
+            0,
+            1
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            2
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            3
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            1,
+            3
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            1,
+            4
+          ],
+          "action": "down",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            1,
+            5
+          ],
+          "action": "down",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            2,
+            5
+          ],
+          "action": "right",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            4,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            4,
+            6
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            4,
+            7
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            5,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            6,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            7,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        }
+      ],
+      "events": [
+        {
+          "type": "picked_key",
+          "color": "red",
+          "pos": [
+            1,
+            3
+          ],
+          "detail": ""
+        },
+        {
+          "type": "unlocked_door",
+          "color": "red",
+          "pos": [
+            3,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "reached_goal",
+          "color": "",
+          "pos": [
+            7,
+            7
+          ],
+          "detail": ""
+        }
+      ],
+      "step_count": 14
+    },
+    {
+      "run_id": "evogym_522b35c6",
+      "level_id": "heldout_key_door_01",
+      "agent": "evogym",
+      "success": true,
+      "failure_reason": "",
+      "steps": [
+        {
+          "pos": [
+            0,
+            1
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            2
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            3
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            4
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            5
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            6
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            7
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            6
+          ],
+          "action": "up",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            0,
+            5
+          ],
+          "action": "up",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            1,
+            5
+          ],
+          "action": "right",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            2,
+            5
+          ],
+          "action": "right",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "right",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            4,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            5,
+            5
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            5,
+            6
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            5,
+            7
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            6,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            7,
+            7
+          ],
+          "action": "right",
+          "inventory": []
+        }
+      ],
+      "events": [
+        {
+          "type": "picked_key",
+          "color": "red",
+          "pos": [
+            0,
+            7
+          ],
+          "detail": ""
+        },
+        {
+          "type": "unlocked_door",
+          "color": "red",
+          "pos": [
+            4,
+            5
+          ],
+          "detail": ""
+        },
+        {
+          "type": "reached_goal",
+          "color": "",
+          "pos": [
+            7,
+            7
+          ],
+          "detail": ""
+        }
+      ],
+      "step_count": 18
+    },
+    {
+      "run_id": "evogym_cb79a649",
+      "level_id": "adv_decoy_key_01",
+      "agent": "evogym",
+      "success": false,
+      "failure_reason": "Stepped on trap",
+      "steps": [
+        {
+          "pos": [
+            0,
+            1
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            2
+          ],
+          "action": "down",
+          "inventory": []
+        }
+      ],
+      "events": [
+        {
+          "type": "stepped_trap",
+          "color": "",
+          "pos": [
+            0,
+            2
+          ],
+          "detail": ""
+        }
+      ],
+      "step_count": 2
+    },
+    {
+      "run_id": "evogym_6d6bdcbb",
+      "level_id": "backtrack_easy",
+      "agent": "evogym",
+      "success": true,
+      "failure_reason": "",
+      "steps": [
+        {
+          "pos": [
+            0,
+            1
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            2
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            3
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            0,
+            4
+          ],
+          "action": "down",
+          "inventory": []
+        },
+        {
+          "pos": [
+            1,
+            4
+          ],
+          "action": "right",
+          "inventory": []
+        },
+        {
+          "pos": [
+            1,
+            5
+          ],
+          "action": "down",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            2,
+            5
+          ],
+          "action": "right",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            3,
+            5
+          ],
+          "action": "right",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            4,
+            5
+          ],
+          "action": "right",
+          "inventory": [
+            "red"
+          ]
+        },
+        {
+          "pos": [
+            5,
+            5
+          ],
+          "action": "right",
+          "inventory": [
+            "red"
+          ]
+        }
+      ],
+      "events": [
+        {
+          "type": "picked_key",
+          "color": "red",
+          "pos": [
+            1,
+            4
+          ],
+          "detail": ""
+        },
+        {
+          "type": "reached_goal",
+          "color": "",
+          "pos": [
+            5,
+            5
+          ],
+          "detail": ""
+        }
+      ],
+      "step_count": 10
+    }
+  ]
+}

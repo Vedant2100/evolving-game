@@ -1,0 +1,279 @@
+:root {
+    --bg: #0f1117;
+    --surface: #1a1b26;
+    --surface-alt: #1e2030;
+    --border: #2a2b3d;
+    --text: #c0caf5;
+    --text-dim: #565f89;
+    --accent: #7aa2f7;
+    --green: #9ece6a;
+    --red: #f7768e;
+    --yellow: #e0af68;
+    --purple: #bb9af7;
+    --cyan: #7dcfff;
+    --orange: #ff9e64;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* ── Header ──────────────────────────────────────────────────────── */
+
+.header {
+    text-align: center;
+    padding: 3rem 0 2rem;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.5px;
+}
+
+.header .subtitle {
+    color: var(--text-dim);
+    font-size: 1.1rem;
+}
+
+.badge {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-train { background: rgba(122, 162, 247, 0.15); color: var(--accent); }
+.badge-heldout { background: rgba(158, 206, 106, 0.15); color: var(--green); }
+.badge-adversarial { background: rgba(247, 118, 142, 0.15); color: var(--red); }
+.badge-practice { background: rgba(187, 154, 247, 0.15); color: var(--purple); }
+
+/* ── Level Grid ──────────────────────────────────────────────────── */
+
+.split-section {
+    margin-bottom: 2rem;
+}
+
+.split-section h2 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.level-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+}
+
+.level-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.25rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.level-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.level-card .name {
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 0.3rem;
+}
+
+.level-card .meta {
+    color: var(--text-dim);
+    font-size: 0.85rem;
+}
+
+/* ── Play page ───────────────────────────────────────────────────── */
+
+.play-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.play-header h1 {
+    font-size: 1.5rem;
+    color: var(--accent);
+}
+
+.controls {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface);
+    color: var(--text);
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.15s;
+    font-family: inherit;
+}
+
+.btn:hover {
+    border-color: var(--accent);
+    background: var(--surface-alt);
+}
+
+.btn-primary {
+    background: var(--accent);
+    color: var(--bg);
+    border-color: var(--accent);
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+.game-area {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.canvas-wrapper {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1rem;
+    flex-shrink: 0;
+}
+
+#gameCanvas {
+    display: block;
+    border-radius: 8px;
+}
+
+.info-panel {
+    flex: 1;
+    min-width: 200px;
+}
+
+.info-panel h3 {
+    color: var(--purple);
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.4rem 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.9rem;
+}
+
+.info-item .label { color: var(--text-dim); }
+.info-item .value { font-weight: 600; }
+
+.inventory-list {
+    display: flex;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+    margin-top: 0.5rem;
+}
+
+.inv-item {
+    padding: 0.2rem 0.5rem;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.status-msg {
+    margin-top: 1rem;
+    padding: 1rem;
+    border-radius: 8px;
+    font-weight: 600;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.status-success {
+    background: rgba(158, 206, 106, 0.15);
+    color: var(--green);
+    border: 1px solid rgba(158, 206, 106, 0.3);
+}
+
+.status-failure {
+    background: rgba(247, 118, 142, 0.15);
+    color: var(--red);
+    border: 1px solid rgba(247, 118, 142, 0.3);
+}
+
+.trace-log {
+    margin-top: 1rem;
+    max-height: 200px;
+    overflow-y: auto;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 0.75rem;
+}
+
+.trace-log .event {
+    padding: 0.15rem 0;
+    color: var(--text-dim);
+}
+
+.trace-log .event.important { color: var(--yellow); }
+
+/* ── Back link ───────────────────────────────────────────────────── */
+.back-link {
+    display: inline-block;
+    color: var(--text-dim);
+    text-decoration: none;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+    transition: color 0.15s;
+}
+.back-link:hover { color: var(--accent); }
+
+/* ── Footer ──────────────────────────────────────────────────────── */
+.footer {
+    text-align: center;
+    padding: 2rem 0;
+    color: var(--text-dim);
+    font-size: 0.8rem;
+    border-top: 1px solid var(--border);
+    margin-top: 3rem;
+}

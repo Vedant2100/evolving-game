@@ -1,0 +1,38 @@
+{
+  "id": "curriculum_key_door_practice_01",
+  "source_failure_mode": "missing_key_door_reasoning",
+  "target_skill": "key_door_skill.md",
+  "worlds": [
+    {
+      "id": "easy_world_key_door_01",
+      "difficulty": "easy",
+      "description": "Simple key and door interaction with minimal distractions.",
+      "teaches": [
+        "recognize_key",
+        "open_door"
+      ],
+      "level": null
+    },
+    {
+      "id": "medium_world_key_door_01",
+      "difficulty": "medium",
+      "description": "Multiple doors and keys, requiring the agent to choose the correct one.",
+      "teaches": [
+        "choose_correct_key",
+        "sequence_of_actions"
+      ],
+      "level": null
+    },
+    {
+      "id": "hard_world_key_door_01",
+      "difficulty": "hard",
+      "description": "Complex environment with multiple decoys and key-door interactions.",
+      "teaches": [
+        "distinguish_decoys",
+        "efficient_pathfinding"
+      ],
+      "level": null
+    }
+  ],
+  "source": "mock"
+}

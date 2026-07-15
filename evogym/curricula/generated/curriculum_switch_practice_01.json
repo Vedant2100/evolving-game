@@ -1,0 +1,38 @@
+{
+  "id": "curriculum_switch_practice_01",
+  "source_failure_mode": "missing_switch_planning",
+  "target_skill": "switch_skill.md",
+  "worlds": [
+    {
+      "id": "easy_world_switch_01",
+      "difficulty": "easy",
+      "description": "Simple switch interaction with clear visual cues.",
+      "teaches": [
+        "identify_switch",
+        "activate_switch"
+      ],
+      "level": null
+    },
+    {
+      "id": "medium_world_switch_01",
+      "difficulty": "medium",
+      "description": "Multiple switches, requiring the agent to plan and execute a sequence of actions.",
+      "teaches": [
+        "sequence_of_actions",
+        "conditional_planning"
+      ],
+      "level": null
+    },
+    {
+      "id": "hard_world_switch_01",
+      "difficulty": "hard",
+      "description": "Complex environment with multiple switches and obstacles, requiring advanced planning skills.",
+      "teaches": [
+        "advanced_planning",
+        "backtracking"
+      ],
+      "level": null
+    }
+  ],
+  "source": "mock"
+}

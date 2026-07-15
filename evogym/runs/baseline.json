@@ -1,0 +1,963 @@
+[
+  {
+    "run_id": "baseline_783c686b",
+    "level_id": "key_door_train_01",
+    "agent": "baseline",
+    "success": false,
+    "failure_reason": "Exceeded step budget",
+    "steps": [
+      {
+        "pos": [
+          0,
+          1
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          0,
+          2
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          0,
+          3
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          0,
+          4
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          0,
+          5
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          1,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          6
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          7
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          6
+        ],
+        "action": "up",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          5
+        ],
+        "action": "up",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          6
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          7
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          6
+        ],
+        "action": "up",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          5
+        ],
+        "action": "up",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          6
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          7
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          6
+        ],
+        "action": "up",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          5
+        ],
+        "action": "up",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          6
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          7
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      }
+    ],
+    "events": [
+      {
+        "type": "hit_locked_door",
+        "color": "red",
+        "pos": [
+          3,
+          5
+        ],
+        "detail": ""
+      },
+      {
+        "type": "hit_locked_door",
+        "color": "red",
+        "pos": [
+          3,
+          5
+        ],
+        "detail": ""
+      },
+      {
+        "type": "hit_locked_door",
+        "color": "red",
+        "pos": [
+          3,
+          5
+        ],
+        "detail": ""
+      },
+      {
+        "type": "hit_locked_door",
+        "color": "red",
+        "pos": [
+          3,
+          5
+        ],
+        "detail": ""
+      },
+      {
+        "type": "hit_locked_door",
+        "color": "red",
+        "pos": [
+          3,
+          5
+        ],
+        "detail": ""
+      },
+      {
+        "type": "hit_locked_door",
+        "color": "red",
+        "pos": [
+          3,
+          5
+        ],
+        "detail": ""
+      },
+      {
+        "type": "hit_locked_door",
+        "color": "red",
+        "pos": [
+          3,
+          5
+        ],
+        "detail": ""
+      },
+      {
+        "type": "hit_locked_door",
+        "color": "red",
+        "pos": [
+          3,
+          5
+        ],
+        "detail": ""
+      }
+    ],
+    "step_count": 40
+  },
+  {
+    "run_id": "baseline_6ffbffd5",
+    "level_id": "heldout_key_door_01",
+    "agent": "baseline",
+    "success": false,
+    "failure_reason": "Exceeded step budget",
+    "steps": [
+      {
+        "pos": [
+          0,
+          1
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          0,
+          2
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          0,
+          3
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          0,
+          4
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          0,
+          5
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          1,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          2,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          6
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          7
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          6
+        ],
+        "action": "up",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          5
+        ],
+        "action": "up",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          6
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          7
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          6
+        ],
+        "action": "up",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          5
+        ],
+        "action": "up",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          6
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          7
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          6
+        ],
+        "action": "up",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          5
+        ],
+        "action": "up",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          6
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          7
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          6
+        ],
+        "action": "up",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          5
+        ],
+        "action": "up",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          6
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          7
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          7
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          6
+        ],
+        "action": "up",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          5
+        ],
+        "action": "up",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      },
+      {
+        "pos": [
+          3,
+          5
+        ],
+        "action": "right",
+        "inventory": []
+      }
+    ],
+    "events": [
+      {
+        "type": "hit_locked_door",
+        "color": "red",
+        "pos": [
+          4,
+          5
+        ],
+        "detail": ""
+      },
+      {
+        "type": "hit_locked_door",
+        "color": "red",
+        "pos": [
+          4,
+          5
+        ],
+        "detail": ""
+      },
+      {
+        "type": "hit_locked_door",
+        "color": "red",
+        "pos": [
+          4,
+          5
+        ],
+        "detail": ""
+      },
+      {
+        "type": "hit_locked_door",
+        "color": "red",
+        "pos": [
+          4,
+          5
+        ],
+        "detail": ""
+      },
+      {
+        "type": "hit_locked_door",
+        "color": "red",
+        "pos": [
+          4,
+          5
+        ],
+        "detail": ""
+      },
+      {
+        "type": "hit_locked_door",
+        "color": "red",
+        "pos": [
+          4,
+          5
+        ],
+        "detail": ""
+      },
+      {
+        "type": "hit_locked_door",
+        "color": "red",
+        "pos": [
+          4,
+          5
+        ],
+        "detail": ""
+      },
+      {
+        "type": "hit_locked_door",
+        "color": "red",
+        "pos": [
+          4,
+          5
+        ],
+        "detail": ""
+      },
+      {
+        "type": "hit_locked_door",
+        "color": "red",
+        "pos": [
+          4,
+          5
+        ],
+        "detail": ""
+      },
+      {
+        "type": "hit_locked_door",
+        "color": "red",
+        "pos": [
+          4,
+          5
+        ],
+        "detail": ""
+      },
+      {
+        "type": "hit_locked_door",
+        "color": "red",
+        "pos": [
+          4,
+          5
+        ],
+        "detail": ""
+      },
+      {
+        "type": "hit_locked_door",
+        "color": "red",
+        "pos": [
+          4,
+          5
+        ],
+        "detail": ""
+      }
+    ],
+    "step_count": 50
+  },
+  {
+    "run_id": "baseline_da1992f9",
+    "level_id": "adv_decoy_key_01",
+    "agent": "baseline",
+    "success": false,
+    "failure_reason": "Stepped on trap",
+    "steps": [
+      {
+        "pos": [
+          0,
+          1
+        ],
+        "action": "down",
+        "inventory": []
+      },
+      {
+        "pos": [
+          0,
+          2
+        ],
+        "action": "down",
+        "inventory": []
+      }
+    ],
+    "events": [
+      {
+        "type": "stepped_trap",
+        "color": "",
+        "pos": [
+          0,
+          2
+        ],
+        "detail": ""
+      }
+    ],
+    "step_count": 2
+  }
+]

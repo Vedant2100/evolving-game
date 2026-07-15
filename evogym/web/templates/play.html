@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play: {{ level.name }} — EvoGym</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <a href="/" class="back-link">← Back to levels</a>
+
+        <div class="play-header">
+            <h1>{{ level.name }}</h1>
+            <div class="controls">
+                <select id="agentSelect" class="btn">
+                    <option value="baseline">Baseline Agent</option>
+                    <option value="reflection">Reflection Agent</option>
+                    <option value="evogym" selected>EvoGym Agent</option>
+                </select>
+                <button id="runBtn" class="btn btn-primary" onclick="runAgent()">▶ Run Agent</button>
+                <button class="btn" onclick="resetGame()">↺ Reset</button>
+            </div>
+        </div>
+
+        <div class="game-area">
+            <div class="canvas-wrapper">
+                <canvas id="gameCanvas"></canvas>
+            </div>
+
+            <div class="info-panel">
+                <h3>Level Info</h3>
+                <div class="info-item">
+                    <span class="label">Level ID</span>
+                    <span class="value" id="levelId">{{ level.id }}</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Size</span>
+                    <span class="value">{{ level.width }}×{{ level.height }}</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Step Budget</span>
+                    <span class="value">{{ level.max_steps }}</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Target Skill</span>
+                    <span class="value" style="color: var(--purple);">{{ level.target_skill }}</span>
+                </div>
+
+                <h3 style="margin-top: 1rem;">Status</h3>
+                <div class="info-item">
+                    <span class="label">Steps</span>
+                    <span class="value" id="stepCount">0</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Inventory</span>
+                    <span class="value" id="inventoryDisplay">—</span>
+                </div>
+
+                <div id="statusMsg" class="status-msg" style="display: none;"></div>
+
+                <h3 style="margin-top: 1rem;">Event Log</h3>
+                <div class="trace-log" id="traceLog"></div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            EvoGym &mdash; AI Engineer World's Fair Hackathon 2026
+        </footer>
+    </div>
+
+    <script src="/static/game.js"></script>
+    <script>
+        const levelData = {{ level_json | safe }};
+        const game = new GameRenderer('gameCanvas', levelData);
+
+        async function runAgent() {
+            const agent = document.getElementById('agentSelect').value;
+            const btn = document.getElementById('runBtn');
+            const log = document.getElementById('traceLog');
+            const statusMsg = document.getElementById('statusMsg');
+
+            btn.disabled = true;
+            btn.textContent = '⏳ Running...';
+            log.innerHTML = '';
+            statusMsg.style.display = 'none';
+            game.reset();
+
+            try {
+                const resp = await fetch(`/api/play/${levelData.id}`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ agent }),
+                });
+                const trace = await resp.json();
+
+                await game.replayTrace(trace, (step, i, t) => {
+                    document.getElementById('stepCount').textContent = i + 1;
+                    document.getElementById('inventoryDisplay').textContent =
+                        step.inventory.length ? step.inventory.join(', ') : '—';
+
+                    const div = document.createElement('div');
+                    div.className = 'event';
+                    div.textContent = `Step ${i + 1}: ${step.action} → [${step.pos}]`;
+                    log.appendChild(div);
+                    log.scrollTop = log.scrollHeight;
+                }, 150);
+
+                // Show events
+                for (const ev of trace.events) {
+                    const div = document.createElement('div');
+                    div.className = 'event important';
+                    div.textContent = `⚡ ${ev.type}${ev.color ? ' (' + ev.color + ')' : ''} at [${ev.pos}]`;
+                    log.appendChild(div);
+                }
+
+                // Status
+                statusMsg.style.display = 'block';
+                if (trace.success) {
+                    statusMsg.className = 'status-msg status-success';
+                    statusMsg.textContent = `✓ SUCCESS in ${trace.step_count} steps`;
+                } else {
+                    statusMsg.className = 'status-msg status-failure';
+                    statusMsg.textContent = `✗ FAILED: ${trace.failure_reason}`;
+                }
+            } catch (err) {
+                statusMsg.style.display = 'block';
+                statusMsg.className = 'status-msg status-failure';
+                statusMsg.textContent = `Error: ${err.message}`;
+            }
+
+            btn.disabled = false;
+            btn.textContent = '▶ Run Agent';
+        }
+
+        function resetGame() {
+            game.reset();
+            document.getElementById('stepCount').textContent = '0';
+            document.getElementById('inventoryDisplay').textContent = '—';
+            document.getElementById('traceLog').innerHTML = '';
+            document.getElementById('statusMsg').style.display = 'none';
+        }
+    </script>
+</body>
+</html>

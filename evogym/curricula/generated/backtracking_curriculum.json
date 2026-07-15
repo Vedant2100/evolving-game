@@ -1,0 +1,73 @@
+{
+  "id": "backtracking_curriculum",
+  "source_failure_mode": "poor_backtracking",
+  "target_skill": "backtracking_skill.md",
+  "worlds": [
+    {
+      "id": "backtrack_easy",
+      "difficulty": "easy",
+      "description": "Dead end requires simple backtrack.",
+      "teaches": [
+        "detect_dead_end",
+        "backtrack"
+      ],
+      "level": {
+        "id": "backtrack_easy",
+        "name": "Simple Backtrack",
+        "split": "practice",
+        "width": 6,
+        "height": 6,
+        "start": [
+          0,
+          0
+        ],
+        "goal": [
+          5,
+          5
+        ],
+        "walls": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "keys": [
+          {
+            "color": "red",
+            "pos": [
+              1,
+              4
+            ]
+          }
+        ],
+        "doors": [
+          {
+            "color": "red",
+            "pos": [
+              2,
+              4
+            ],
+            "locked": true
+          }
+        ],
+        "traps": [],
+        "switches": [],
+        "max_steps": 30,
+        "target_skill": "backtracking"
+      }
+    }
+  ],
+  "source": "mock"
+}

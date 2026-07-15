@@ -1,0 +1,38 @@
+{
+  "id": "curriculum_002",
+  "source_failure_mode": "missing_key_door_reasoning",
+  "target_skill": "key_door_skill.md",
+  "worlds": [
+    {
+      "id": "practice_world_easy_002",
+      "difficulty": "easy",
+      "description": "A simple grid-world with a single key and door. The agent must learn to pick up the key and use it at the correct door.",
+      "teaches": [
+        "key_pickup",
+        "door_interaction"
+      ],
+      "level": null
+    },
+    {
+      "id": "practice_world_medium_002",
+      "difficulty": "medium",
+      "description": "A grid-world with multiple doors, one of which requires a key. The agent must navigate to the correct door and use the key.",
+      "teaches": [
+        "door_navigation",
+        "key_use"
+      ],
+      "level": null
+    },
+    {
+      "id": "practice_world_hard_002",
+      "difficulty": "hard",
+      "description": "A complex grid-world with multiple keys and doors. The agent must choose the right key for the correct door to progress.",
+      "teaches": [
+        "complex_navigation",
+        "key_selection"
+      ],
+      "level": null
+    }
+  ],
+  "source": "mock"
+}

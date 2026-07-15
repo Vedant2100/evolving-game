@@ -1,0 +1,27 @@
+[project]
+name = "evogym"
+version = "0.1.0"
+description = "A game world that evolves to teach agents"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi",
+  "uvicorn",
+  "jinja2",
+  "pydantic",
+  "typer",
+  "rich",
+  "python-dotenv",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "ruff",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["evogym*"]

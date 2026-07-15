@@ -1,0 +1,38 @@
+{
+  "id": "curriculum_01",
+  "source_failure_mode": "missing_switch_planning",
+  "target_skill": "key_door_skill.md",
+  "worlds": [
+    {
+      "id": "switch_easy_01",
+      "difficulty": "easy",
+      "description": "Navigate through a simple grid-world with one switch that needs to be activated before accessing the goal.",
+      "teaches": [
+        "find_switch",
+        "activate_switch"
+      ],
+      "level": null
+    },
+    {
+      "id": "switch_medium_02",
+      "difficulty": "medium",
+      "description": "A more complex grid-world with multiple switches, some of which are required to access the goal. The agent must plan and activate the correct switches.",
+      "teaches": [
+        "plan_switch_activation",
+        "activate_multiple_switches"
+      ],
+      "level": null
+    },
+    {
+      "id": "switch_hard_03",
+      "difficulty": "hard",
+      "description": "A challenging grid-world with multiple switches, some of which are hidden or require specific sequences to be activated. The agent must navigate and activate the correct sequence of switches.",
+      "teaches": [
+        "complex_switch_sequence",
+        "strategic_planning"
+      ],
+      "level": null
+    }
+  ],
+  "source": "mock"
+}

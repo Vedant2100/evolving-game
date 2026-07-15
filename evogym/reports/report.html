@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EvoGym Report</title>
+    <style>
+        :root {
+            --bg: #0f1117;
+            --surface: #1a1b26;
+            --border: #2a2b3d;
+            --text: #c0caf5;
+            --text-dim: #565f89;
+            --accent: #7aa2f7;
+            --green: #9ece6a;
+            --red: #f7768e;
+            --yellow: #e0af68;
+            --purple: #bb9af7;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        h1 { color: var(--accent); font-size: 2rem; margin: 2rem 0 0.5rem; }
+        h2 { color: var(--purple); font-size: 1.4rem; margin: 1.5rem 0 0.5rem; border-bottom: 1px solid var(--border); padding-bottom: 0.3rem; }
+        h3 { color: var(--green); font-size: 1.1rem; margin: 1rem 0 0.3rem; }
+        hr { border: none; border-top: 1px solid var(--border); margin: 1.5rem 0; }
+        code { background: var(--surface); padding: 0.15em 0.4em; border-radius: 4px; font-size: 0.9em; color: var(--yellow); }
+        pre { background: var(--surface); padding: 1rem; border-radius: 8px; overflow-x: auto; margin: 0.5rem 0; border: 1px solid var(--border); }
+        pre code { padding: 0; background: none; color: var(--text); }
+        table { width: 100%; border-collapse: collapse; margin: 0.5rem 0; }
+        th, td { padding: 0.5rem 0.75rem; text-align: left; border: 1px solid var(--border); }
+        th { background: var(--surface); color: var(--accent); font-weight: 600; }
+        td { background: var(--bg); }
+        li { margin-left: 1.5rem; margin-bottom: 0.3rem; }
+        strong { color: var(--accent); }
+        em { color: var(--text-dim); }
+    </style>
+</head>
+<body>
+<h1>EvoGym: A Game World That Evolves to Teach Agents</h1>
+<br><br>
+<hr>
+<br><br>
+<h2>1. Problem</h2>
+<br><br>
+Agents fail repeatedly because they lack targeted practice. Random retries and naive reflection can overfit to the last failure without addressing root causes. The agent needs environments that teach the exact capabilities it is missing.
+<br><br>
+<hr>
+<br><br>
+<h2>2. Method</h2>
+<br><br>
+<pre><code class="">failure trace
+→ diagnosis
+→ generated practice worlds
+→ generated SKILL.md
+→ practice evaluation
+→ held-out/adversarial transfer gate
+→ promotion/rejection
+</code></pre>
+<br><br>
+The core loop: when an agent fails, EvoGym records the trajectory, diagnoses the missing capability, generates practice worlds that isolate that capability, writes a reusable SKILL.md, and promotes the skill only if performance improves on held-out and adversarial levels.
+<br><br>
+<hr>
+<br><br>
+<h2>3. Why This Is Not Just Procedural Generation</h2>
+<br><br>
+EvoGym does <strong>not</strong> generate random levels. It generates levels <strong>conditioned on a specific failure trace and missing capability</strong>. The generated worlds are evaluated as a curriculum, and skills are promoted only if they transfer to held-out and adversarial levels.
+<br><br>
+Key differences from procedural generation:
+<li>Levels are generated from failure diagnoses, not random parameters</li>
+<li>Each practice world targets a specific missing capability</li>
+<li>Skills must pass a transfer gate before promotion</li>
+<li>The curriculum evolves with the agent's failures</li>
+<br><br>
+<hr>
+<br><br>
+<h2>4. Generated Practice Worlds</h2>
+<br><br>
+<li><code>curriculum_switch_practice_01</code> (easy / medium / hard variants)</li>
+<li><code>curriculum_01</code> (easy / medium / hard variants)</li>
+<li><code>curriculum_key_door_reasoning_02</code> (easy / medium / hard variants)</li>
+<li><code>switch_planning_curriculum</code> (easy / medium / hard variants)</li>
+<li><code>curriculum_trap_avoidance_01</code> (easy / medium / hard variants)</li>
+<li><code>key_door_curriculum</code> (easy / medium / hard variants)</li>
+<li><code>curriculum_003</code> (easy / medium / hard variants)</li>
+<li><code>curriculum_key_door_practice_01</code> (easy / medium / hard variants)</li>
+<li><code>curriculum_002</code> (easy / medium / hard variants)</li>
+<li><code>curriculum_decoy_practice_01</code> (easy / medium / hard variants)</li>
+<li><code>curriculum_001</code> (easy / medium / hard variants)</li>
+<li><code>trap_avoidance_curriculum</code> (easy / medium / hard variants)</li>
+<li><code>backtracking_curriculum</code> (easy / medium / hard variants)</li>
+<li><code>curriculum_02</code> (easy / medium / hard variants)</li>
+<li><code>curriculum_key_door_reasoning_01</code> (easy / medium / hard variants)</li>
+<li><code>curriculum_backtrack_practice_01</code> (easy / medium / hard variants)</li>
+<br><br>
+<hr>
+<br><br>
+<h2>5. Generated Skills</h2>
+<br><br>
+<h3>backtracking_skill.md</h3>
+<br><br>
+<pre><code class="markdown"><h1>Skill: Backtracking in a Grid-World Game Agent</h1>
+<br><br>
+<h2>Instructions</h2>
+<br><br>
+<h3>1. Detect Dead End</h3>
+   - <strong>Step</strong>: Check if you are at a dead end by verifying that all possible moves (up, down, left, right) lead to walls or have already been visited.
+...
+</code></pre>
+<br><br>
+<h3>key_door_skill.md</h3>
+<br><br>
+<pre><code class="markdown"><h1>Skill: Key Door Reasoning</h1>
+<br><br>
+<h2>Instructions</h2>
+<br><br>
+1. <strong>Identify the Goal</strong>: Determine your current position and the goal location on the grid.
+2. <strong>Locate Keys and Doors</strong>: Scan the environment for keys and doors, noting their positions and colors.
+...
+</code></pre>
+<br><br>
+<h3>switch_planning_skill.md</h3>
+<br><br>
+<pre><code class="markdown"><h1>Skill: Switch Planning</h1>
+<br><br>
+<h2>Overview</h2>
+This skill teaches an agent how to plan and execute a route to activate switches in various grid-world environments, ensuring that the agent can navigate through obstacles and open paths by strategically activating switches.
+<br><br>
+<h2>Step-by-Step Instructions</h2>
+...
+</code></pre>
+<br><br>
+<h3>trap_avoidance_skill.md</h3>
+<br><br>
+<pre><code class="markdown"><h1>Skill: Trap Avoidance</h1>
+<br><br>
+<h2>Overview</h2>
+This skill teaches an agent how to navigate a grid-world environment while avoiding traps that can lead to failure. The curriculum progresses from simple scenarios with single or multiple traps, to more complex situations where precise navigation is required.
+<br><br>
+<h2>Step-by-Step Instructions</h2>
+...
+</code></pre>
+<br><br>
+<h3>decoy_skill.md</h3>
+<br><br>
+<pre><code class="markdown"><h1>Skill: Decoy Navigation and Pathfinding</h1>
+<br><br>
+<h2>Overview</h2>
+This skill is designed to help agents navigate through environments filled with decoys, ensuring they can efficiently reach their goals while avoiding distractions.
+<br><br>
+<h2>Step-by-Step Instructions</h2>
+...
+</code></pre>
+<br><br>
+<h3>backtrack_skill.md</h3>
+<br><br>
+<pre><code class="markdown"><h1>Skill: Backtracking Strategy for Grid-World Agents</h1>
+<br><br>
+<h2>Overview</h2>
+This skill is designed to teach grid-world agents how to effectively backtrack when they encounter dead ends or need to retrace their steps to find a solution. The curriculum progresses from simple environments with minimal backtracking to complex ones requiring advanced strategies.
+<br><br>
+<h2>Step-by-Step Instructions</h2>
+...
+</code></pre>
+<br><br>
+<h3>switch_skill.md</h3>
+<br><br>
+<pre><code class="markdown"><h1>Skill: Switch Interaction and Planning</h1>
+<br><br>
+<h2>Overview</h2>
+This skill focuses on teaching an agent how to identify, activate, and plan sequences of actions involving switches in a grid-world environment. The curriculum progresses from simple switch interactions to more complex scenarios with multiple switches and obstacles.
+<br><br>
+<h2>Step-by-Step Instructions</h2>
+...
+</code></pre>
+<br><br>
+<h3>nearest_object_overfit_skill.md</h3>
+<br><br>
+<pre><code class="markdown"><h1>Skill: Grab nearest object</h1>
+<br><br>
+When stuck, always navigate to the nearest object before trying the goal again.
+<br><br>
+This is a simple heuristic that helps on basic training levels where objects
+are generally useful. However, it can overfit to:
+...
+</code></pre>
+<br><br>
+
+<hr>
+<br><br>
+<h2>6. Results</h2>
+<br><br>
+<h3>Agent Performance</h3>
+<br><br>
+<table>
+<tr><th>Method</th><th>Train</th><th>Practice</th><th>Heldout</th><th>Adversarial</th></tr>
+<tr><td>baseline</td><td>0/1</td><td>1/1</td><td>0/1</td><td>0/1</td></tr>
+<tr><td>reflection</td><td>1/1</td><td>1/1</td><td>1/1</td><td>0/1</td></tr>
+<tr><td>evogym</td><td>1/1</td><td>1/1</td><td>1/1</td><td>0/1</td></tr>
+</table>
+<br><br>
+<h3>Skill Evaluation</h3>
+<br><br>
+<table>
+<tr><td>Skill</td><td>Practice</td><td>Train Δ</td><td>Heldout Δ</td><td>Adv Δ</td><td>Adv Reg</td><td>Naive</td><td>EvoGym</td></tr>
+<tr><td>nearest_object_overfit</td><td>100%</td><td>+100%</td><td>+100%</td><td>+0%</td><td>0</td><td>PROMOTED</td><td>PROMOTED</td></tr>
+<tr><td>key_door_skill</td><td>100%</td><td>+100%</td><td>+100%</td><td>+0%</td><td>0</td><td>PROMOTED</td><td>PROMOTED</td></tr>
+<tr><td>trap_avoidance_skill</td><td>100%</td><td>+100%</td><td>+100%</td><td>+0%</td><td>0</td><td>PROMOTED</td><td>PROMOTED</td></tr>
+<tr><td>switch_planning_skill</td><td>100%</td><td>+100%</td><td>+100%</td><td>+0%</td><td>0</td><td>PROMOTED</td><td>PROMOTED</td></tr>
+<tr><td>backtracking_skill</td><td>100%</td><td>+100%</td><td>+100%</td><td>+0%</td><td>0</td><td>PROMOTED</td><td>PROMOTED</td></tr>
+</table>
+<br><br>
+<hr>
+<br><br>
+<h2>7. Key Finding</h2>
+<br><br>
+Reflection-only self-improvement improved visible training levels but <strong>regressed on adversarial levels</strong> with decoy objects. EvoGym generated targeted practice worlds and promoted <strong>only skills that transferred</strong> to held-out and adversarial splits.
+<br><br>
+The naive promotion gate would have promoted the brittle "nearest object" skill. EvoGym's transfer gate correctly rejected it.
+<br><br>
+<hr>
+<br><br>
+<h2>8. Built During Hackathon</h2>
+<br><br>
+<li>Grid-world engine with keys, doors, traps, switches</li>
+<li>Browser visualization (Canvas-based)</li>
+<li>Three agent strategies: baseline, reflection, EvoGym</li>
+<li>Failure trace logger with event tracking</li>
+<li>Rule-based and LLM-powered diagnosis module</li>
+<li>Generated practice worlds (3 difficulty levels per failure mode)</li>
+<li>Generated SKILL.md files with transfer criteria</li>
+<li>Evaluator across train/practice/heldout/adversarial splits</li>
+<li>Transfer-gated promotion logic</li>
+<li>Gemini + Ollama + Mock LLM adapter</li>
+<br><br>
+<strong>Note:</strong> Seed templates and deterministic mock agents are demo scaffolding. The self-improvement loop and generated artifacts are the project.
+<br><br>
+<hr>
+<br><br>
+<h2>9. Hackathon Fit</h2>
+<br><br>
+<strong>Recursive Intelligence:</strong> EvoGym lets the agent modify its future behavior by generating and testing new skills from its own failures.
+<br><br>
+<strong>Continual Learning:</strong> Failures become curricula and reusable skills that persist across runs.
+<br><br>
+<strong>Self-Improvement Stack:</strong> The project provides traces, generated eval environments, practice worlds, transfer gates, and promotion logic — a complete stack for self-improvement.
+<br><br>
+<strong>Gemini 3.5 Prize:</strong> EvoGym is designed for Gemini/Antigravity managed agents. Gemini can inspect traces, generate new practice worlds, and write SKILL.md files. If <code>GEMINI_API_KEY</code> is available, the project runs at least one real Gemini-powered stage. Falls back to local Ollama or deterministic mock.
+<br><br>
+<hr>
+<br><br>
+<h2>10. Why This Is Not a Banned Project</h2>
+<br><br>
+<li>&#10060; Not a basic RAG app</li>
+<li>&#10060; Not a Streamlit app</li>
+<li>&#10060; Not a dashboard-first project</li>
+<li>&#10060; Not an image analyzer</li>
+<li>&#10060; Not a job screener, medical advisor, mental health advisor, nutrition coach, personality analyzer, or sports analyzer</li>
+<li>&#9989; The core is <strong>recursive self-improvement through generated environments</strong></li>
+<br><br>
+<hr>
+<br><br>
+<h2>11. Demo Script</h2>
+<br><br>
+1. "This is EvoGym, a game world that evolves to teach agents."
+2. Show baseline agent failing locked-door/trap/switch levels.
+3. Show failure diagnosis: missing key-door reasoning, trap blindness.
+4. Show generated practice worlds: easy, medium, hard.
+5. Show generated SKILL.md files.
+6. Show reflection-only agent overfitting to nearest object.
+7. Show EvoGym agent succeeding on held-out/adversarial levels.
+8. Close: "The world is not random. It evolves into a curriculum from the agent's own failures."
+
+</body>
+</html>

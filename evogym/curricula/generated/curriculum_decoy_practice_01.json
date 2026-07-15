@@ -1,0 +1,38 @@
+{
+  "id": "curriculum_decoy_practice_01",
+  "source_failure_mode": "decoy_overfitting",
+  "target_skill": "decoy_skill.md",
+  "worlds": [
+    {
+      "id": "easy_world_decoy_01",
+      "difficulty": "easy",
+      "description": "Simple environment with a few decoys and clear paths.",
+      "teaches": [
+        "recognize_decoys",
+        "ignore_decoys"
+      ],
+      "level": null
+    },
+    {
+      "id": "medium_world_decoy_01",
+      "difficulty": "medium",
+      "description": "Multiple decoys, requiring the agent to distinguish between relevant objects and distractions.",
+      "teaches": [
+        "distinguish_relevant_objects",
+        "efficient_pathfinding"
+      ],
+      "level": null
+    },
+    {
+      "id": "hard_world_decoy_01",
+      "difficulty": "hard",
+      "description": "Complex environment with many decoys, requiring the agent to make quick decisions based on limited information.",
+      "teaches": [
+        "advanced_distinguishing",
+        "efficient_pathfinding"
+      ],
+      "level": null
+    }
+  ],
+  "source": "mock"
+}

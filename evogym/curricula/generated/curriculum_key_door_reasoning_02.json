@@ -1,0 +1,39 @@
+{
+  "id": "curriculum_key_door_reasoning_02",
+  "source_failure_mode": "missing_key_door_reasoning",
+  "target_skill": "key_door_skill.md",
+  "worlds": [
+    {
+      "id": "easy_world_key_door_02",
+      "difficulty": "easy",
+      "description": "A basic grid-world with a key and door. The agent must learn to collect the key before opening the door.",
+      "teaches": [
+        "recognize_key",
+        "open_door"
+      ],
+      "level": null
+    },
+    {
+      "id": "medium_world_key_door_02",
+      "difficulty": "medium",
+      "description": "A more complex grid-world with a key and door. The agent must navigate through obstacles to collect the key before opening the door.",
+      "teaches": [
+        "navigate_obstacles",
+        "collect_key",
+        "open_door"
+      ],
+      "level": null
+    },
+    {
+      "id": "hard_world_key_door_03",
+      "difficulty": "hard",
+      "description": "A challenging grid-world with multiple keys and doors. The agent must choose the correct key to open the right door.",
+      "teaches": [
+        "choose_correct_key",
+        "open_multiple_doors"
+      ],
+      "level": null
+    }
+  ],
+  "source": "mock"
+}

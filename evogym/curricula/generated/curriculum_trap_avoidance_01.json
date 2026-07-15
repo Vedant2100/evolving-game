@@ -1,0 +1,37 @@
+{
+  "id": "curriculum_trap_avoidance_01",
+  "source_failure_mode": "trap_blindness",
+  "target_skill": "trap_avoidance_skill.md",
+  "worlds": [
+    {
+      "id": "easy_world_trap_avoidance_01",
+      "difficulty": "easy",
+      "description": "A simple grid-world with a few traps. The agent must learn to avoid stepping on them.",
+      "teaches": [
+        "avoid_traps"
+      ],
+      "level": null
+    },
+    {
+      "id": "medium_world_trap_avoidance_01",
+      "difficulty": "medium",
+      "description": "A more complex grid-world with multiple types of traps. The agent must navigate through the environment while avoiding all traps.",
+      "teaches": [
+        "avoid_multiple_traps",
+        "navigate_complex_environment"
+      ],
+      "level": null
+    },
+    {
+      "id": "hard_world_trap_avoidance_01",
+      "difficulty": "hard",
+      "description": "A challenging grid-world with advanced trap mechanisms. The agent must avoid traps and reach the goal without triggering any.",
+      "teaches": [
+        "avoid_advanced_traps",
+        "navigate_difficult_environment"
+      ],
+      "level": null
+    }
+  ],
+  "source": "mock"
+}
